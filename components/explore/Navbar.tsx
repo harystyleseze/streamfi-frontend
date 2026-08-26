@@ -283,18 +283,9 @@ export default function Navbar({}: NavbarProps) {
             <input
               id="search-input"
               ref={searchInputRef}
+              aria-label="Search StreamFi"
               type="text"
               placeholder="Search"
-              value={searchQuery}
-              onChange={e => {
-                setSearchQuery(e.target.value);
-                setIsSearchDropdownOpen(true);
-              }}
-              onFocus={() =>
-                searchResults.length && setIsSearchDropdownOpen(true)
-              }
-              className="w-full bg-input rounded-xl py-2 pl-10 pr-4 text-sm outline-none focus:ring-1 focus:ring-highlight"
-            />
             <Search
               className="absolute left-3 top-[47%] transform -translate-y-1/2 text-gray-400"
               size={16}
